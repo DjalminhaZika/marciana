@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TraficCar - Next-Gen Automotive</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <main>
+    <h1>Seja bem vindo a TraficCar</h1>
+
+    <section id="cadastro">
+      <h2></h2>
+      <form>
+        <div>
+          <label>Código:</label>
+          <input name="codigo" readonly>
+
+          <label>Produto:</label>
+          <input name="nome" placeholder="Nome do produto">
+
+          <label>Descrição:</label>
+          <textarea name="descricao" rows="3" placeholder="Descrição do produto"></textarea>
+
+          <label>Preço (R$):</label>
+          <input name="preco" placeholder="150000.00">
+        </div>
+
+        <aside>
+          <img alt="Pré-visualização">
+          <label>Foto (máx 10 letras):</label>
+          <input name="foto" maxlength="10" placeholder="ex: fusca">
+        </aside>
+
+        <footer>
+          <button type="button" class="salvar" onclick="salvar()">Salvar</button>
+          <button type="button" class="voltar" onclick="navegar('lista')">Ver Lista</button>
+        </footer>
+      </form>
+    </section>
+
+    <section id="lista">
+      <h2>LISTA DE PRODUTOS</h2>
+      <button class="salvar" onclick="novo()">Cadastrar Produto</button>
+      <table>
+        <thead>
+          <tr>
+            <th>Código</th>
+            <th>Produto</th>
+            <th>Descrição</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="exclusao">
+      <h2>EXCLUSÃO DE PRODUTOS</h2>
+      <article></article>
+      <footer>
+        <button class="excluir" onclick="confirmar()">Confirmar Exclusão</button>
+        <button class="voltar" onclick="navegar('lista')">Cancelar</button>
+      </footer>
+    </section>
+  </main>
+
+  <script src="java.js"></script>
+</body>
+</html>
